@@ -23,6 +23,7 @@ vim.g.maplocalleader = "\\"
 
 -- Setup lazy.nvim
 require("lazy").setup({
+-- vim.lsp.config({
   spec = {
     -- import your plugins
     { import = "plugins" },

@@ -41,5 +41,7 @@ cmd("set titlestring=NVIM:\\ %{substitute(getcwd(),\\ $HOME,\\ '~',\\ '')}")
 -- vim.g.python3_host_prog = os.getenv('HOME') .. '/.pyenv/versions/py3nvim/bin/python'
 -- vim.g.loaded_perl_provider = 0
 
+-- cmd('colorscheme vague')
+-- cmd('colorscheme vesper')
 cmd('colorscheme tokyonight-night')
 -- cmd('colorscheme tokyodark')
